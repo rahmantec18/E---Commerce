@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-display: "Syne", "Space Grotesk", sans-serif;
+  --font-tech: "Space Grotesk", system-ui, sans-serif;
+  --font-serif-editorial: "Instrument Serif", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* ============================================
+   DYNAMIC CATEGORY VISUAL IDENTITIES
+   Each business category gets a truly distinct
+   aesthetic, surface, ink, radius, & accent.
+   ============================================ */
+
+:root,
+[data-theme="all"] {
+  --bg: #f6f4ef;
+  --surface: #ffffff;
+  --surface-alt: #edeae3;
+  --ink: #111110;
+  --ink-muted: #5c5a55;
+  --border: rgba(17, 17, 16, 0.1);
+  --accent: #ff4d2a;
+  --accent-ink: #ffffff;
+  --badge-bg: #111110;
+  --badge-ink: #f6f4ef;
+  --card-radius: 1.25rem;
+  --btn-radius: 9999px;
+  --nav-bg: rgba(246, 244, 239, 0.82);
+}
+
+[data-theme="streetwear"] {
+  --bg: #0c0c0f;
+  --surface: #151519;
+  --surface-alt: #1f1f25;
+  --ink: #f4f4f0;
+  --ink-muted: #9e9ea6;
+  --border: rgba(244, 244, 240, 0.12);
+  --accent: #ff4d2a;
+  --accent-ink: #0c0c0f;
+  --badge-bg: #ff4d2a;
+  --badge-ink: #0c0c0f;
+  --card-radius: 0.375rem;
+  --btn-radius: 0.25rem;
+  --nav-bg: rgba(12, 12, 15, 0.84);
+}
+
+[data-theme="tech"] {
+  --bg: #edf1f6;
+  --surface: #ffffff;
+  --surface-alt: #e1e7ef;
+  --ink: #0b1220;
+  --ink-muted: #4c596e;
+  --border: rgba(11, 18, 32, 0.1);
+  --accent: #2563eb;
+  --accent-ink: #ffffff;
+  --badge-bg: #0b1220;
+  --badge-ink: #ffffff;
+  --card-radius: 0.875rem;
+  --btn-radius: 0.5rem;
+  --nav-bg: rgba(237, 241, 246, 0.84);
+}
+
+[data-theme="wellness"] {
+  --bg: #eef2ea;
+  --surface: #fafbf7;
+  --surface-alt: #e3e9dd;
+  --ink: #1d2f26;
+  --ink-muted: #556a5f;
+  --border: rgba(29, 47, 38, 0.11);
+  --accent: #b86b4b;
+  --accent-ink: #ffffff;
+  --badge-bg: #263e32;
+  --badge-ink: #f4f6f0;
+  --card-radius: 1.75rem;
+  --btn-radius: 9999px;
+  --nav-bg: rgba(238, 242, 234, 0.84);
+}
+
+[data-theme="living"] {
+  --bg: #f4ede2;
+  --surface: #fbf7f1;
+  --surface-alt: #e9dfd0;
+  --ink: #28211c;
+  --ink-muted: #6c5f55;
+  --border: rgba(40, 33, 28, 0.11);
+  --accent: #c97728;
+  --accent-ink: #ffffff;
+  --badge-bg: #28211c;
+  --badge-ink: #f4ede2;
+  --card-radius: 1rem;
+  --btn-radius: 9999px;
+  --nav-bg: rgba(244, 237, 226, 0.84);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  transition: background-color 480ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 420ms cubic-bezier(0.22, 1, 0.36, 1);
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-tech {
+  font-family: var(--font-tech);
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif-editorial);
+}
+
+.font-mono-label {
+  font-family: var(--font-mono);
+}
+
+/* Subtle engineering grid pattern for Tech category */
+.tech-grid-pattern {
+  background-image: linear-gradient(rgba(11, 18, 32, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(11, 18, 32, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Subtle organic grain overlay for Streetwear dark editorial */
+.street-grid-lines {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 100% 48px;
+}
+
+/* Marquee animation */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Custom slim scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 120, 120, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 120, 120, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+}
