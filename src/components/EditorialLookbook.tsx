@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Plus, ArrowUpRight } from 'lucide-react';
 import { LOOKBOOK_HOTSPOTS } from '../data/products';
+import { assetUrl } from '../utils/assetUrl';
 import type { Product } from '../types';
 
 interface EditorialLookbookProps {
@@ -25,7 +26,7 @@ export const EditorialLookbook: React.FC<EditorialLookbookProps> = ({ products, 
           {/* Left Shoppable Flat-Lay Canvas */}
           <div className="relative aspect-[16/11] w-full overflow-hidden lg:col-span-8 lg:aspect-auto lg:min-h-[500px]">
             <img
-              src="/images/editorial-drop.jpg"
+              src={assetUrl('images/editorial-drop.jpg')}
               alt="KOVA Season 04 Shoppable Editorial Flatlay"
               className="h-full w-full object-cover"
             />

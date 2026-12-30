@@ -1,3 +1,4 @@
+import { assetUrl } from '../utils/assetUrl';
 import type { Product } from '../types';
 
 export const PRODUCTS: Product[] = [
@@ -12,7 +13,7 @@ export const PRODUCTS: Product[] = [
     badge: 'Limited Drop',
     rating: 4.9,
     reviewCount: 128,
-    image: '/images/prod-sw-jacket.jpg',
+    image: assetUrl('images/prod-sw-jacket.jpg'),
     description:
       'Cut in an articulated boxy crop from Japanese 3-layer matte ripstop. Features fully taped seams, concealed Aquaguard zips, and magnetic storm cuffs engineered for wet urban transit.',
     variants: [
@@ -43,7 +44,7 @@ export const PRODUCTS: Product[] = [
     badge: 'Bestseller',
     rating: 4.9,
     reviewCount: 342,
-    image: '/images/prod-sw-hoodie.jpg',
+    image: assetUrl('images/prod-sw-hoodie.jpg'),
     description:
       'Our signature drop-shoulder pullover milled from 520 GSM organic loop-back cotton. Enzyme washed for a lived-in matte fade with a self-lined double hood that holds its structure.',
     variants: [
@@ -72,7 +73,7 @@ export const PRODUCTS: Product[] = [
     price: 112,
     rating: 4.8,
     reviewCount: 94,
-    image: '/images/prod-sw-tote.jpg',
+    image: assetUrl('images/prod-sw-tote.jpg'),
     description:
       'Low-profile geometric everyday carry constructed with abrasion-resistant matte nylon, quick-release titanium buckle, and padded interior sleeve for tablets up to 11 inches.',
     variants: [
@@ -104,7 +105,7 @@ export const PRODUCTS: Product[] = [
     badge: 'Editor Pick',
     rating: 4.9,
     reviewCount: 214,
-    image: '/images/prod-tech-headphones.jpg',
+    image: assetUrl('images/prod-tech-headphones.jpg'),
     description:
       'Machined from bead-blasted anodized aluminum with adaptive 48dB active noise cancellation, lossless USB-C audio, and breathable lambskin-alternative memory foam ear cushions.',
     variants: [
@@ -134,7 +135,7 @@ export const PRODUCTS: Product[] = [
     badge: 'New Release',
     rating: 4.8,
     reviewCount: 163,
-    image: '/images/prod-tech-keyboard.jpg',
+    image: assetUrl('images/prod-tech-keyboard.jpg'),
     description:
       'Compact 65% wireless mechanical keyboard sculpted from a solid block of 6063 aluminum. Gasket-mounted polycarbonate plate produces a creamy, resonant acoustic signature straight out of the box.',
     variants: [
@@ -161,7 +162,7 @@ export const PRODUCTS: Product[] = [
     price: 128,
     rating: 4.7,
     reviewCount: 89,
-    image: '/images/prod-tech-charger.jpg',
+    image: assetUrl('images/prod-tech-charger.jpg'),
     description:
       'A weighted desk anchor finished in brushed titanium and smoked glass. Delivers certified 15W Qi2 magnetic fast charging for phone, watch, and earbuds via one braided cable.',
     variants: [
@@ -190,7 +191,7 @@ export const PRODUCTS: Product[] = [
     badge: 'Clean Icon',
     rating: 4.9,
     reviewCount: 412,
-    image: '/images/prod-well-serum.jpg',
+    image: assetUrl('images/prod-well-serum.jpg'),
     description:
       'A silk-light amber treatment powered by 5% bio-peptide complex, tremella mushroom, and triple hyaluronic acid to restore glass-skin bounce without heaviness or stickiness.',
     variants: [
@@ -217,7 +218,7 @@ export const PRODUCTS: Product[] = [
     price: 58,
     rating: 4.8,
     reviewCount: 276,
-    image: '/images/prod-well-cream.jpg',
+    image: assetUrl('images/prod-well-cream.jpg'),
     description:
       'Whipped botanical emulsion housed in a reusable matte ceramic jar with sustainable ash-wood cap. Locks in overnight hydration with five bio-identical ceramides and oat lipids.',
     variants: [
@@ -244,7 +245,7 @@ export const PRODUCTS: Product[] = [
     price: 42,
     rating: 4.8,
     reviewCount: 184,
-    image: '/images/prod-well-mist.jpg',
+    image: assetUrl('images/prod-well-mist.jpg'),
     description:
       'An ultra-fine micro-cloud mist distilled from organic centella asiatica, wild chamomile, and mineral spring water. Instantly calms post-screen redness and sets bare-skin glow.',
     variants: [
@@ -273,7 +274,7 @@ export const PRODUCTS: Product[] = [
     badge: 'Studio Favorite',
     rating: 4.9,
     reviewCount: 238,
-    image: '/images/prod-liv-lamp.jpg',
+    image: assetUrl('images/prod-liv-lamp.jpg'),
     description:
       'Sculpted without trailing cords to carry warm architectural light from desk to dinner table. Three-stage capacitive dimmer transitions seamlessly from reading clarity to candlelit amber.',
     variants: [
@@ -302,7 +303,7 @@ export const PRODUCTS: Product[] = [
     price: 78,
     rating: 4.7,
     reviewCount: 112,
-    image: '/images/prod-liv-diffuser.jpg',
+    image: assetUrl('images/prod-liv-diffuser.jpg'),
     description:
       'Turned from raw unfilled travertine so every piece displays unique mineral veining. Paired with Hinoki Cypress & Smoked Cedar essential oil blend for four months of subtle scent.',
     variants: [
@@ -328,7 +329,7 @@ export const PRODUCTS: Product[] = [
     price: 54,
     rating: 4.9,
     reviewCount: 195,
-    image: '/images/prod-liv-cup.jpg',
+    image: assetUrl('images/prod-liv-cup.jpg'),
     description:
       'Set of two wheel-thrown double-walled ceramic tumblers designed to cradle flat whites, matcha, or double espressos comfortably with zero handle bulk. Dishwasher safe matte glaze.',
     variants: [

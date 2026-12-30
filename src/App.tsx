@@ -21,6 +21,7 @@ import { StickyCardStack } from './components/framer/StickyCardStack';
 import { FAQs } from './components/framer/FAQs';
 import { InverseMenu } from './components/framer/InverseMenu';
 import { WhatsAppChat } from './components/framer/WhatsAppChat';
+import { assetUrl } from './utils/assetUrl';
 
 export function App() {
   const [activeCategory, setActiveCategory] = useState<CategoryId>('all');
@@ -189,8 +190,8 @@ export function App() {
                 <SwatchAccordion onSelectCategory={setActiveCategory} />
 
                 <ScrollZoomReveal
-                  videoUrl="/videos/showreel.mp4"
-                  posterImage="/images/editorial-drop.jpg"
+                  videoUrl={assetUrl('videos/showreel.mp4')}
+                  posterImage={assetUrl('images/editorial-drop.jpg')}
                   leftText="©2026"
                   rightText="Showreel"
                   buttonText="Play Film"

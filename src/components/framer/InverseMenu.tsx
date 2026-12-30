@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, ArrowUpRight, Search, ShoppingBag, Heart } from 'lucide-react';
 import { CATEGORY_LIST } from '../../data/categories';
+import { assetUrl } from '../../utils/assetUrl';
 import type { CategoryId } from '../../types';
 
 interface InverseMenuProps {
@@ -20,7 +21,7 @@ const MENU_ITEMS = [
     index: '00',
     title: 'Flagship',
     subtitle: 'Curated index across all worlds',
-    image: '/images/editorial-drop.jpg',
+    image: assetUrl('images/editorial-drop.jpg'),
   },
   ...CATEGORY_LIST.map((c, idx) => ({
     id: c.id as CategoryId,

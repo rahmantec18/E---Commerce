@@ -1,6 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { motion, useScroll, useTransform, useSpring } from 'framer-motion';
 import { Play, Pause, Volume2, VolumeX } from 'lucide-react';
+import { assetUrl } from '../../utils/assetUrl';
 
 interface ScrollZoomRevealProps {
   videoUrl?: string;
@@ -11,8 +12,8 @@ interface ScrollZoomRevealProps {
 }
 
 export const ScrollZoomReveal: React.FC<ScrollZoomRevealProps> = ({
-  videoUrl = '/videos/showreel.mp4',
-  posterImage = '/images/editorial-drop.jpg',
+  videoUrl = assetUrl('videos/showreel.mp4'),
+  posterImage = assetUrl('images/editorial-drop.jpg'),
   leftText = '©2026',
   rightText = 'Showreel',
   buttonText = 'Play film',

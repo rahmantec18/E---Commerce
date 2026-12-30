@@ -5,6 +5,7 @@ import type { CategoryId, Product } from '../types';
 import { FLAGSHIP_MARQUEE_ITEMS } from '../data/categories';
 import { MagneticGlowButton } from './framer/MagneticGlowButton';
 import { RotatingLogo } from './framer/RotatingLogo';
+import { assetUrl } from '../utils/assetUrl';
 
 interface FlagshipHeroProps {
   featuredProduct: Product;
@@ -150,7 +151,7 @@ export const FlagshipHero: React.FC<FlagshipHeroProps> = ({
                 className="group relative col-span-7 aspect-[3/4] overflow-hidden rounded-3xl text-left shadow-lg"
               >
                 <img
-                  src="/images/prod-sw-hoodie.jpg"
+                  src={assetUrl('images/prod-sw-hoodie.jpg')}
                   alt="KOVA Streetwear Drop 04 Heavyweight Hoodie"
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
@@ -171,7 +172,7 @@ export const FlagshipHero: React.FC<FlagshipHeroProps> = ({
                   className="group relative aspect-[4/4.3] overflow-hidden rounded-3xl text-left shadow-md"
                 >
                   <img
-                    src="/images/cat-tech.jpg"
+                    src={assetUrl('images/cat-tech.jpg')}
                     alt="KOVA Tech and Everyday Carry"
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -190,7 +191,7 @@ export const FlagshipHero: React.FC<FlagshipHeroProps> = ({
                   className="group relative flex-1 overflow-hidden rounded-3xl text-left shadow-md"
                 >
                   <img
-                    src="/images/prod-well-serum.jpg"
+                    src={assetUrl('images/prod-well-serum.jpg')}
                     alt="KOVA Clean Botanical Skincare"
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />

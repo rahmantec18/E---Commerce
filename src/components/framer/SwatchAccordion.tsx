@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Plus, ArrowUpRight } from 'lucide-react';
 import type { CoreCategoryId } from '../../types';
+import { CATEGORY_MAP } from '../../data/categories';
+import { assetUrl } from '../../utils/assetUrl';
 
 interface SwatchItem {
   id: string;
@@ -126,6 +128,15 @@ export const SwatchAccordion: React.FC<SwatchAccordionProps> = ({ onSelectCatego
                 src={item.image}
                 alt={item.title}
                 loading="lazy"
+                onError={(e) => {
+                  const fallback =
+                    item.id === 'sw-materials'
+                      ? assetUrl('images/editorial-drop.jpg')
+                      : CATEGORY_MAP[item.category].heroImage;
+                  if (e.currentTarget.src !== fallback) {
+                    e.currentTarget.src = fallback;
+                  }
+                }}
                 className="pointer-events-none absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <div className="pointer-events-none absolute inset-0" style={{ background: item.bgGradient }} />

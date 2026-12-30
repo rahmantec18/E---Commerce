@@ -1,3 +1,4 @@
+import { assetUrl } from '../utils/assetUrl';
 import type { CategoryMeta, CoreCategoryId } from '../types';
 
 export const CATEGORY_LIST: CategoryMeta[] = [
@@ -9,7 +10,7 @@ export const CATEGORY_LIST: CategoryMeta[] = [
     aestheticLabel: 'Raw Urban Editorial',
     description:
       'Heavyweight 520 GSM organic fleece, weatherproof technical shells, and modular carry pieces cut in limited numbered drops.',
-    heroImage: '/images/cat-streetwear.jpg',
+    heroImage: assetUrl('images/cat-streetwear.jpg'),
     accentHex: '#FF4D2A',
     bgHex: '#0D0D0F',
     inkHex: '#F4F4F0',
@@ -31,7 +32,7 @@ export const CATEGORY_LIST: CategoryMeta[] = [
     aestheticLabel: 'Precision Industrial',
     description:
       'CNC-machined anodized aluminum peripherals, studio-tuned spatial audio, and GaN power architecture designed to belong on your desk.',
-    heroImage: '/images/cat-tech.jpg',
+    heroImage: assetUrl('images/cat-tech.jpg'),
     accentHex: '#2563EB',
     bgHex: '#EDF1F6',
     inkHex: '#0B1220',
@@ -53,7 +54,7 @@ export const CATEGORY_LIST: CategoryMeta[] = [
     aestheticLabel: 'Botanical Apothecary',
     description:
       'Dermatologist-formulated actives wrapped in refillable frosted glass and matte ceramic vessels. Zero synthetic fragrance, zero filler.',
-    heroImage: '/images/cat-wellness.jpg',
+    heroImage: assetUrl('images/cat-wellness.jpg'),
     accentHex: '#B86B4B',
     bgHex: '#EEF2EA',
     inkHex: '#1D2F26',
@@ -75,7 +76,7 @@ export const CATEGORY_LIST: CategoryMeta[] = [
     aestheticLabel: 'Warm Architectural',
     description:
       'Cordless ambient lighting, hand-thrown stoneware, and carved travertine pieces crafted to elevate quiet mornings and late studio nights.',
-    heroImage: '/images/cat-living.jpg',
+    heroImage: assetUrl('images/cat-living.jpg'),
     accentHex: '#C97728',
     bgHex: '#F4EDE2',
     inkHex: '#28211C',
